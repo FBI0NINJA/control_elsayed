@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon.png" width="128" alt="Control Elsayed">
+  <img src="icon.png" width="128" alt="Control Elsayed">
 </p>
 
 <h1 align="center">Control Elsayed</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="images/screenshot-main.png" alt="Control Elsayed window" width="820">
+  <img src="screenshot-main.png" alt="Control Elsayed window" width="820">
 </p>
 
 ---
@@ -110,10 +110,10 @@
 
 | الصورة | إيه اللي فيها |
 | --- | --- |
-| `images/screenshot-main.png` | نافذة البرنامج وهي شغالة |
-| `images/screenshot-edit-mode.png` | وضع التعديل F2 والدواير على الشاشة |
-| `images/setup-diagram.png` | طريقة التوصيل: الكمبيوتر ← USB ← الموبايل |
-| `images/icon.png` و `images/icon.ico` | أيقونة البرنامج |
+| `screenshot-main.png` | نافذة البرنامج وهي شغالة |
+| `screenshot-edit-mode.png` | وضع التعديل F2 والدواير على الشاشة |
+| `setup-diagram.png` | طريقة التوصيل: الكمبيوتر ← USB ← الموبايل |
+| `icon.png` و `icon.ico` | أيقونة البرنامج |
 
 > **ملاحظة أمانة:** الصورتين اللي فيه شاشة موبايل هي **رندر لنافذة البرنامج بنفس كود الرسم**، بس بصورة موبايل تجريبية (محاكاة) لأن التصوير محتاج موبايل متوصل بالكابل. اللي فيها مش تصوير لجهاز حقيقي.
 
@@ -125,7 +125,9 @@ control_elsayed/
 ├── run.bat                تنصيب المكتبات وتشغيل البرنامج
 ├── requirements.txt
 ├── keymap.json            أماكن الأزرار (بيتعدل من وضع التعديل)
-├── images/                أيقونة وصور
+├── icon.png / icon.ico    أيقونة البرنامج
+├── screenshot-*.png       صور البرنامج
+├── setup-diagram.png      رسمة التوصيل
 ├── LICENSE
 └── README.md
 ```
@@ -203,7 +205,9 @@ control_elsayed.py   the app
 run.bat              install dependencies, then run
 requirements.txt
 keymap.json          button layout, written by edit mode
-images/              icon and screenshots
+icon.png / icon.ico  app icon
+screenshot-*.png     window screenshots
+setup-diagram.png    wiring diagram
 LICENSE
 ```
 
